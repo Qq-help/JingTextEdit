@@ -1,0 +1,38 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/20.ico</file>
+        <file>img/103.bmp</file>
+        <file>img/120.bmp</file>
+        <file>img/430.bmp</file>
+        <file>img/BLD.BMP</file>
+        <file>img/cut.bmp</file>
+        <file>img/DBLUNDR.BMP</file>
+        <file>img/exit.bmp</file>
+        <file>img/ITL.BMP</file>
+        <file>img/New.png</file>
+        <file>img/new2.bmp</file>
+        <file>img/open3.bmp</file>
+        <file>img/paste.bmp</file>
+        <file>img/UNDRLN.BMP</file>
+        <file>img/WORDUNDR.BMP</file>
+        <file>img/save.png</file>
+        <file>img/save-line.png</file>
+        <file>img/open.png</file>
+        <file>../../../../../Downloads/gongjulan.png</file>
+        <file>../../../../../Downloads/changeline.png</file>
+        <file>../../../../../Downloads/font.png</file>
+        <file>../../../../../Downloads/replace.png</file>
+        <file>../../../../../Downloads/Find.png</file>
+        <file>../../../../../Downloads/paste.png</file>
+        <file>../../../../../Downloads/Copy.png</file>
+        <file>../../../../../Downloads/cut.png</file>
+        <file>../../../../../Downloads/exit.png</file>
+        <file>../../../../../Downloads/lingcunwei.png</file>
+        <file>../../../../../Downloads/zhuangtailan.png</file>
+        <file>../../../../../Downloads/All.png</file>
+        <file>../../../../../Downloads/linenumber.png</file>
+        <file>../../../../../Downloads/fontcolor.png</file>
+        <file>../../../../../Downloads/huifu.png</file>
+        <file>../../../../../Downloads/chexiao.png</file>
+    </qresource>
+</RCC>
